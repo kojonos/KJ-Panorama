@@ -1,0 +1,27 @@
+{
+    "name": "kojonos/kj-panorama",
+    "description": "Customizable forum header images with titles, subtitles and dark mode support.",
+    "type": "flarum-extension",
+    "keywords": [
+        "flarum",
+        "extension",
+        "header",
+        "banner",
+        "panorama",
+        "design"
+    ],
+    "license": "MIT",
+    "require": {
+        "flarum/core": "^2.0"
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "ᴋᴊ Panorama",
+            "icon": {
+                "name": "fas fa-image",
+                "backgroundColor": "#606895",
+                "color": "#ffffff"
+            }
+        }
+    }
+}

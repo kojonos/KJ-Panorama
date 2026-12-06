@@ -1,0 +1,162 @@
+// Panorama – Compact administration
+
+.PanoramaAdmin {
+  > .container {
+    width: 100%;
+    max-width: none;
+  }
+
+  .Form {
+    width: 100%;
+    max-width: none;
+  }
+
+  .Form-group {
+    margin: 0 0 8px !important;
+    padding: 0 !important;
+  }
+
+  .Form-group > label {
+    margin: 0 0 4px !important;
+  }
+
+  h3 {
+    margin: 8px 0 !important;
+    padding: 0 !important;
+  }
+
+  hr {
+    margin: 10px 0 !important;
+    border: 0;
+    border-top: 1px solid var(--control-bg);
+  }
+
+  .helpText {
+    margin: 4px 0 8px !important;
+  }
+
+  .FormControl {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.PanoramaAdmin-layout {
+  display: block;
+  width: 100%;
+}
+
+.PanoramaAdmin-previewColumn {
+  position: sticky;
+  top: var(--header-height);
+  z-index: 10;
+  width: 100%;
+  padding: 8px 0 12px;
+  margin-bottom: 12px;
+  background: var(--body-bg);
+  border-bottom: 1px solid var(--control-bg);
+}
+
+.PanoramaAdmin-previewSection {
+  width: 100%;
+}
+
+.PanoramaAdmin-previewButtons {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.PanoramaAdmin-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  text-align: center;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: var(--border-radius);
+}
+
+.PanoramaAdmin-previewTitle {
+  font-weight: 700;
+  line-height: 1.2;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.55);
+}
+
+.PanoramaAdmin-previewSubtitle {
+  line-height: 1.4;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.55);
+}
+
+.PanoramaAdmin-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+
+  > .Form-group {
+    flex: 1 1 150px;
+  }
+}
+
+.PanoramaAdmin-slider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 350px;
+
+  input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    accent-color: var(--primary-color);
+  }
+
+  span {
+    min-width: 55px;
+    text-align: right;
+  }
+}
+
+.PanoramaAdmin-color {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  input {
+    width: 36px;
+    height: 28px;
+    padding: 2px;
+    border: 1px solid var(--control-bg);
+    border-radius: var(--border-radius);
+    background: var(--body-bg);
+    cursor: pointer;
+  }
+}
+
+.PanoramaAdmin-save {
+  margin-top: 10px !important;
+}
+
+
+// Optional description preview
+
+.PanoramaAdmin-previewDescription {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-height: 0;
+  overflow: auto;
+  line-height: 1.5;
+  text-align: center;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.PanoramaAdmin textarea.FormControl {
+  resize: vertical;
+}

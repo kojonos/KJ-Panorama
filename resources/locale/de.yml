@@ -1,0 +1,36 @@
+kojonos-kj-panorama:
+  admin:
+    general: Allgemeine Einstellungen
+    enabled: Panorama anzeigen
+    collapsible: Einklappen erlauben
+    images: Hintergrundbilder
+    light: Bild-URL für den hellen Modus
+    dark: Bild-URL für den dunklen Modus
+    image_help: Wenn nur ein Hintergrundbild angegeben wird, erscheint dieses in beiden Farbmodi.
+    height: Bildhöhe
+    typography: Titel und Untertitel
+    title: Titel
+    subtitle: Untertitel
+    titleSize: Schriftgröße des Titels
+    subtitleSize: Schriftgröße des Untertitels
+    titleColor: Schriftfarbe des Titels
+    subtitleColor: Schriftfarbe des Untertitels
+    descriptionHeading: Zusätzliche Beschreibung
+    description: Beschreibung
+    descriptionSize: Schriftgröße der Beschreibung
+    descriptionColor: Schriftfarbe der Beschreibung
+    descriptionBackground: Hintergrundfarbe
+    descriptionOpacity: Deckkraft des Hintergrunds
+    descriptionWidth: Breite des Textfeldes
+    black: Schwarz
+    white: Weiß
+    preview: Live-Vorschau
+    light_mode: Heller Modus
+    dark_mode: Dunkler Modus
+    disabled_notice: Panorama ist deaktiviert und wird im Forum nicht angezeigt.
+    save: Änderungen speichern
+    saved: Die Einstellungen wurden gespeichert.
+    save_error: Die Einstellungen konnten nicht gespeichert werden.
+    invalid_url: Bitte gib eine gültige Bild-URL ein.
+  forum:
+    toggle: Panorama ein- oder ausklappen

@@ -1,0 +1,36 @@
+kojonos-kj-panorama:
+  admin:
+    general: General settings
+    enabled: Show panorama
+    collapsible: Allow collapsing
+    images: Background images
+    light: Image URL for light mode
+    dark: Image URL for dark mode
+    image_help: If only one background image is provided, it will be displayed in both color modes.
+    height: Image height
+    typography: Title and subtitle
+    title: Title
+    subtitle: Subtitle
+    titleSize: Title font size
+    subtitleSize: Subtitle font size
+    titleColor: Title font color
+    subtitleColor: Subtitle font color
+    descriptionHeading: Additional description
+    description: Description
+    descriptionSize: Description font size
+    descriptionColor: Description font color
+    descriptionBackground: Background color
+    descriptionOpacity: Background opacity
+    descriptionWidth: Description width
+    black: Black
+    white: White
+    preview: Live preview
+    light_mode: Light mode
+    dark_mode: Dark mode
+    disabled_notice: Panorama is disabled and will not be displayed in the forum.
+    save: Save changes
+    saved: Settings have been saved.
+    save_error: Settings could not be saved.
+    invalid_url: Please enter a valid image URL.
+  forum:
+    toggle: Expand or collapse panorama
